@@ -1,0 +1,26 @@
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px; 
+  width: 100%;
+}
+
+#attendance {
+  width: calc(66% - 5px); 
+}
+
+#leave, #salary, #dashboard, #user {
+  width: calc(33% - 10px); 
+}
+
+.top-row, .bottom-row {
+  padding: 15px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  color: white;
+  min-height: 150px;
+}
+
+.move-item { cursor: move; }
+.dragging { opacity: 0.5; }
+.h2 { margin-top: 0; }

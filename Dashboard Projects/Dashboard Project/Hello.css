@@ -1,0 +1,32 @@
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px; 
+  width: 100%;
+}
+
+.top-row {
+  width: calc(50% - 5px); 
+  padding: 15px;
+  box-sizing: border-box;
+  border-radius: 5%;
+}
+
+.bottom-row {
+  width: calc(33.33% - 7px);
+  padding: 15px;
+  box-sizing: border-box;
+  border-radius: 5%;
+}
+.h2
+{
+    color: aliceblue;
+    size: 18pc;
+    font-family: poppins;
+}
+.p
+{
+    color: aliceblue;
+    font-family: poppins;
+    size: 15pc;
+}
